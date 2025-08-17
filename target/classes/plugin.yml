@@ -1,0 +1,18 @@
+name: CobraRankChat
+version: 1.1
+main: com.orbitiz.cobraRankChat.CobraRankChat
+api-version: 1.20
+description: Private chat for ranked players
+author: Orbitiz
+softdepend: [PlaceholderAPI]
+commands:
+  rc:
+    description: Send message to rank chat
+    usage: /rc <message>
+  rankchat:
+    description: Alias of /rc
+    usage: /rankchat <message>
+permissions:
+  cobrarankchat.use:
+    description: Access to rank chat
+    default: false

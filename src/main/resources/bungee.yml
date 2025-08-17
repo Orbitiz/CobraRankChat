@@ -1,0 +1,5 @@
+name: CobraRankChat
+main: com.orbitiz.cobraRankChat.CobraRankChat
+version: 1.0
+author: Orbitiz
+description: Network-wide rank chat for players with permission
